@@ -1,0 +1,65 @@
+name: Bug report
+description: Report an issue in Voltra
+labels: ["bug"]
+body:
+  - type: input
+    id: voltra_version
+    attributes:
+      label: Voltra version
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows version and edition
+      placeholder: "Windows 11 Pro 24H2 (26100)"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: CPU / GPU / driver version
+    validations:
+      required: true
+  - type: dropdown
+    id: gpu_mod
+    attributes:
+      label: Modified or mobile GPU (mobile chip / custom VBIOS)?
+      options:
+        - "No (desktop stock)"
+        - "Yes (laptop / mobile GPU)"
+        - "Yes (custom or flashed VBIOS)"
+        - "Not sure"
+    validations:
+      required: true
+  - type: dropdown
+    id: active_api
+    attributes:
+      label: Active graphics API
+      options:
+        - "DX11"
+        - "DX12"
+        - "Vulkan"
+        - "Hidden by protection"
+    validations:
+      required: true
+  - type: checkboxes
+    id: in_game_toggles
+    attributes:
+      label: Enabled in the game itself
+      options:
+        - label: Frame Generation
+        - label: Reflex / Anti-Lag / XeLL
+        - label: VRR / G-Sync / FreeSync
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log excerpt
+      render: text

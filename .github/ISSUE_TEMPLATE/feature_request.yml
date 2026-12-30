@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an improvement for Voltra
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: User goal
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: policy_check
+    attributes:
+      label: Policy check
+      options:
+        - label: Does not require Ring0 kernel drivers
+          required: true
+        - label: Does not touch active VPN / DPI tunnels
+          required: true
