@@ -1,106 +1,83 @@
-**RU Русский** • [EN English](docs/EN/README.md)
+<p align="center"><img src="docs/images/icons/voltra-logo.png" width="84" height="84" alt="Voltra logo" /></p>
+
+[RU Русский](docs/docs/README.md) • **EN English**
 
 # Voltra
 
-# Приложение для Windows 10 и 11, которое готовит ПК к игровой сессии и возвращает исходные настройки после выхода.
+Приложение для Windows 10 и 11, которое готовит ПК к игровой сессии и возвращает исходные настройки после выхода.
 
-# • Главная (docs/images/icons/nav\_home.png) — быстрый старт, сводка конфигурации ПК, статус VRR и подхват запущенных игр.
+- <img src="docs/images/icons/nav_home.png" width="16" height="16" alt="" /> **Главная** — quick start, PC summary, VRR status, and external game attach
+- <img src="docs/images/icons/nav_games.png" width="16" height="16" alt="" /> **Игры и моды** — filters, favorites, hidden list, alternate .exe, and per-session frame generation archives
+- <img src="docs/images/icons/nav_system.png" width="16" height="16" alt="" /> **Система и память** — two process columns (active and throttled), VPN / DPI protection, and shader cache guard (4–30 GB)
+- <img src="docs/images/icons/nav_power.png" width="16" height="16" alt="" /> **Лимиты питания и частот** — stock GPU power limit (
+nvidia-smi), CPU ceiling (powercfg), and external tweak check
+- <img src="docs/images/icons/nav_settings.png" width="16" height="16" alt="" /> **Отчёты и настройки** — themes, 75–100% opacity, RU / EN language, FPS logs, and update checks
+- <img src="docs/images/icons/nav_contacts.png" width="16" height="16" alt="" /> **Контакты** — project channel, feedback, and links to docs
 
-# • Игры и моды (docs/images/icons/nav\_games.png) — фильтры, избранное, скрытые, альтернативный .exe и подключение архивов генерации кадров на одну сессию.
+## Интерфейс
 
-# • Система и память (docs/images/icons/nav\_system.png) — две колонки процессов (активные и приглушаемые), защита VPN / DPI и контроль кэша шейдеров (4–30 ГБ).
+**Главная**
 
-# • Лимиты питания и частот (docs/images/icons/nav\_power.png) — штатный лимит мощности ГП (nvidia-smi), потолок состояния ЦП (powercfg) и проверка внешних правок.
+![Home](docs/images/home.png)
 
-# • Отчёты и настройки (docs/images/icons/nav\_settings.png) — темы оформления, прозрачность 75–100%, язык RU / EN, логи FPS и проверка обновлений.
+**Игры и моды**
 
-# • Контакты (docs/images/icons/nav\_contacts.png) — канал проекта, обратная связь и ссылки на документы.
+![Games & Mods](docs/images/games.png)
 
-# 
+**Система и память**
 
-# Интерфейс
+![System & Memory](docs/images/system.png)
 
-# 
+**Лимиты питания и частот**
 
-# Главная — docs/images/home.png
+![Power & Clock Limits](docs/images/power.png)
 
-# Игры и моды — docs/images/games.png
+**Предупреждение и риски**
 
-# Система и память — docs/images/system.png
+![Отказ от ответственности & Risks](docs/images/power-disclaimer.png)
 
-# Лимиты питания и частот — docs/images/power.png
+### Темы оформления
 
-# Предупреждение и риски — docs/images/power-disclaimer.png
+**AMOLED**
 
-# 
+![AMOLED](docs/images/theme-amoled.png)
 
-# Темы оформления
+**Light Clean**
 
-# 
+![Light Clean](docs/images/theme-light.png)
 
-# AMOLED — docs/images/theme-amoled.png
+**Custom**
 
-# Light Clean — docs/images/theme-light.png
+![Custom](docs/images/theme-custom.png)
 
-# Custom — docs/images/theme-custom.png
+## Быстрый старт (Windows)
 
-# 
+1. Open **Releases** and download the single `Voltra.exe` file from **Assets**.
+2. Run `Voltra.exe` from any folder. If .NET 8 Desktop Runtime x64 is missing, Windows prompts you to open the official Microsoft download page.
+3. If `Voltra.exe` sits next to existing `Logs` and `Mods` folders, it picks them up automatically. Otherwise `Documents\Voltra\Logs` and `Documents\Voltra\Mods` are created only when you choose.
 
-# Быстрый старт (Windows)
+> **Important:** Voltra never installs kernel (Ring0) drivers, never edits GPU voltage curves directly, never bundles third-party `.exe` files, and never closes active VPN or DPI tunnels (`winws`, `winws2`, `goodbyedpi`, `zapret2`, `v2rayN`, `v2rayTun`, `AmneziaWG`, `WireGuard`, `OpenVPN`, `NekoRay`, `Clash Verge`, `Hiddify`).
 
-# 
+## Как это работает
 
-# 1\. Откройте раздел Releases и скачайте одиночный файл Voltra.exe из блока Assets.
+`Launch game or launcher -> Confirm live PID -> Apply session profile -> Auto-restore on exit`
 
-# 2\. Запустите Voltra.exe из любой папки. Если .NET 8 Desktop Runtime x64 ещё не установлен, Windows предложит открыть официальную страницу загрузки Microsoft.
+1. When launched from Home or through an external launcher, Voltra waits for the real game process (up to 300 seconds).
+2. When frame generation or attached mods are active, the native Windows timer resolution stays untouched.
+3. After the game closes, the power plan, timer resolution, and temporary files restore automatically.
 
-# 3\. Если положить Voltra.exe рядом с готовыми папками Logs и Mods, программа подхватит их сама. В остальных случаях папки Документы\\Voltra\\Logs и Документы\\Voltra\\Mods создаются только по вашему выбору.
+## Трей и возможности
 
-# Важно: Voltra не устанавливает драйверы уровня ядра (Ring0), не редактирует кривую напряжения видеокарты напрямую, не вшивает чужие .exe-файлы и не закрывает активные VPN и обходы DPI (winws, winws2, goodbyedpi, zapret2, v2rayN, v2rayTun, AmneziaWG, WireGuard, OpenVPN, NekoRay, Clash Verge, Hiddify).
+- **Tray:** quick window restore, session state toggle, and clean exit with active session rollback.
+- **Games & Mods:** grouping into single-player, co-op, hybrid, and online anti-cheat titles; favorites, hidden list, alternate `.exe`, and per-session frame generation archives (`ModOverlay.lock` + `*.gb_bak`).
+- **System, Memory & Power:** Custom process mode, shader cache guard (4–30 GB), and full-screen power section notice with external utility and limit checks.
+- **FPS Logs:** reads existing logs from CapFrameX, PresentMon, MSI Afterburner / RTSS, and Fraps.
+- **Appearance & Updates:** 5 themes (75–100% opacity), RU | EN languages, and update checks via GitHub Releases.
 
-# 
+## Документы и лицензия
 
-# Как это работает
+Distributed under **All Rights Reserved (Source-Available)** — source code in the Release branch is open for viewing and local builds.
 
-# 
-
-# Запуск игры или лаунчера -> Подтверждение живого PID -> Применение профиля сессии -> Авто-откат при выходе
-
-# 1\. При запуске с «Главной» или через внешний лаунчер Voltra ждёт реальный процесс игры (до 300 секунд).
-
-# 2\. При активной генерации кадров или подключённых модах сохраняется штатный таймер Windows.
-
-# 3\. После закрытия игры схема питания, разрешение таймера и временные файлы восстанавливаются автоматически.
-
-# 
-
-# Трей и возможности
-
-# 
-
-# • Трей: быстрый возврат окна, переключение состояния сессии и чистый выход с откатом активной сессии.
-
-# • Игры и моды: разделение на одиночные, кооперативные, гибридные и сетевые игры с античитом; избранное, скрытые, альтернативный .exe и подключение архивов генерации кадров на одну сессию (ModOverlay.lock + \*.gb\_bak).
-
-# • Система, память и питание: пользовательский режим распределения процессов, контроль кэша шейдеров (4–30 ГБ) и полноэкранное предупреждение раздела питания с проверкой внешних правок лимита мощности.
-
-# • Логи FPS: чтение готовых логов CapFrameX, PresentMon, MSI Afterburner / RTSS и Fraps.
-
-# • Оформление и обновления: 5 тем оформления (прозрачность 75–100%), языки RU | EN и проверка обновлений через GitHub Releases.
-
-# 
-
-# Документы и лицензия
-
-# 
-
-# Проект распространяется по модели All Rights Reserved (Source-Available) — исходный код ветки Release открыт для просмотра и локальной сборки.
-
-# • Пользовательское соглашение — docs/TERMS.md
-
-# • Отказ от ответственности — docs/DISCLAIMER.md
-
-# • Разрешение на заимствование кода — docs/PERMISSION.md
-
-# Если нужно, следующим сообщением так же обычным текстом распишу готовые строки с Markdown-картинками для вставки в корневой README.md.
-
+- [Пользовательское соглашение](docs/TERMS.md)
+- [Отказ от ответственности](docs/DISCLAIMER.md)
+- [Разрешение на заимствование кода](docs/PERMISSION.md)
