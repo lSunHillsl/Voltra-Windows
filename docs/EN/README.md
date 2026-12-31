@@ -10,7 +10,7 @@ Windows 10 and 11 app that prepares your PC for a game session and restores sett
 - <img src="../images/icons/nav_games.png" width="16" height="16" alt="" /> **Games & Mods** — filters, favorites, hidden list, alternate .exe, and per-session frame generation archives
 - <img src="../images/icons/nav_system.png" width="16" height="16" alt="" /> **System & Memory** — two process columns (active and throttled), VPN / DPI protection, and shader cache guard (4–30 GB)
 - <img src="../images/icons/nav_power.png" width="16" height="16" alt="" /> **Power & Clock Limits** — stock GPU power limit (
-nvidia-smi), CPU ceiling (powercfg), and external tweak check
+nnvidia-smi), CPU ceiling (powercfg), and external tweak check
 - <img src="../images/icons/nav_settings.png" width="16" height="16" alt="" /> **Reports & Settings** — themes, 75–100% opacity, RU / EN language, FPS logs, and update checks
 - <img src="../images/icons/nav_contacts.png" width="16" height="16" alt="" /> **Contacts** — project channel, feedback, and links to docs
 

@@ -6,13 +6,13 @@
 
 Приложение для Windows 10 и 11, которое готовит ПК к игровой сессии и возвращает исходные настройки после выхода.
 
-- <img src="docs/images/icons/nav_home.png" width="16" height="16" alt="" /> **Главная** — quick start, PC summary, VRR status, and external game attach
-- <img src="docs/images/icons/nav_games.png" width="16" height="16" alt="" /> **Игры и моды** — filters, favorites, hidden list, alternate .exe, and per-session frame generation archives
-- <img src="docs/images/icons/nav_system.png" width="16" height="16" alt="" /> **Система и память** — two process columns (active and throttled), VPN / DPI protection, and shader cache guard (4–30 GB)
-- <img src="docs/images/icons/nav_power.png" width="16" height="16" alt="" /> **Лимиты питания и частот** — stock GPU power limit (
-nvidia-smi), CPU ceiling (powercfg), and external tweak check
-- <img src="docs/images/icons/nav_settings.png" width="16" height="16" alt="" /> **Отчёты и настройки** — themes, 75–100% opacity, RU / EN language, FPS logs, and update checks
-- <img src="docs/images/icons/nav_contacts.png" width="16" height="16" alt="" /> **Контакты** — project channel, feedback, and links to docs
+- <img src="docs/images/icons/nav_home.png" width="16" height="16" alt="" /> **Главная** — быстрый старт, сводка ПК, статус VRR и подхват игр
+- <img src="docs/images/icons/nav_games.png" width="16" height="16" alt="" /> **Игры и моды** — фильтры, избранное, скрытые, свой .exe и архивы генерации кадров на сессию
+- <img src="docs/images/icons/nav_system.png" width="16" height="16" alt="" /> **Система и память** — две колонки процессов, защита VPN / DPI и кэш шейдеров (4–30 ГБ)
+- <img src="docs/images/icons/nav_power.png" width="16" height="16" alt="" /> **Лимиты питания и частот** — штатный лимит мощности ГП (
+nvidia-smi), потолок ЦП (powercfg), и проверка внешних правок
+- <img src="docs/images/icons/nav_settings.png" width="16" height="16" alt="" /> **Отчёты и настройки** — темы, прозрачность 75–100%, язык RU / EN, логи FPS и обновления
+- <img src="docs/images/icons/nav_contacts.png" width="16" height="16" alt="" /> **Контакты** — канал проекта, обратная связь и ссылки на документы
 
 ## Интерфейс
 
@@ -56,7 +56,8 @@ nvidia-smi), CPU ceiling (powercfg), and external tweak check
 2. Run `Voltra.exe` from any folder. If .NET 8 Desktop Runtime x64 is missing, Windows prompts you to open the official Microsoft download page.
 3. If `Voltra.exe` sits next to existing `Logs` and `Mods` folders, it picks them up automatically. Otherwise `Documents\Voltra\Logs` and `Documents\Voltra\Mods` are created only when you choose.
 
-> **Important:** Voltra never installs kernel (Ring0) drivers, never edits GPU voltage curves directly, never bundles third-party `.exe` files, and never closes active VPN or DPI tunnels (`winws`, `winws2`, `goodbyedpi`, `zapret2`, `v2rayN`, `v2rayTun`, `AmneziaWG`, `WireGuard`, `OpenVPN`, `NekoRay`, `Clash Verge`, `Hiddify`).
+> > [!IMPORTANT]
+> Voltra never installs kernel (Ring0) drivers, never edits GPU voltage curves directly, never bundles third-party `.exe` files, and never closes active VPN or DPI tunnels (`winws`, `winws2`, `goodbyedpi`, `zapret2`, `v2rayN`, `v2rayTun`, `AmneziaWG`, `WireGuard`, `OpenVPN`, `NekoRay`, `Clash Verge`, `Hiddify`).
 
 ## Как это работает
 
