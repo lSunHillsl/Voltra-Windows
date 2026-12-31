@@ -52,12 +52,12 @@ nvidia-smi), потолок ЦП (powercfg), и проверка внешних 
 
 ## Быстрый старт (Windows)
 
-1. Open **Releases** and download the single `Voltra.exe` file from **Assets**.
-2. Run `Voltra.exe` from any folder. If .NET 8 Desktop Runtime x64 is missing, Windows prompts you to open the official Microsoft download page.
-3. If `Voltra.exe` sits next to existing `Logs` and `Mods` folders, it picks them up automatically. Otherwise `Documents\Voltra\Logs` and `Documents\Voltra\Mods` are created only when you choose.
+1. Откройте **Releases** и скачайте одиночный файл `Voltra.exe` из блока **Assets**.
+2. Запустите `Voltra.exe` из любой папки. Если `.NET 8 Desktop Runtime x64` ещё не установлен, Windows предложит открыть официальную страницу загрузки Microsoft.
+3. Если положить `Voltra.exe` рядом с готовыми папками `Logs` и `Mods`, программа подхватит их сама. В остальных случаях `Документы\Voltra\Logs` и `Документы\Voltra\Mods` создаются только по вашему выбору.
 
-> > [!IMPORTANT]
-> Voltra never installs kernel (Ring0) drivers, never edits GPU voltage curves directly, never bundles third-party `.exe` files, and never closes active VPN or DPI tunnels (`winws`, `winws2`, `goodbyedpi`, `zapret2`, `v2rayN`, `v2rayTun`, `AmneziaWG`, `WireGuard`, `OpenVPN`, `NekoRay`, `Clash Verge`, `Hiddify`).
+> [!IMPORTANT]
+> Voltra не ставит драйверы ядра (Ring0), не меняет кривую напряжения ГП напрямую, не вшивает чужие `.exe` и не закрывает активные VPN и обходы DPI (`winws`, `winws2`, `goodbyedpi`, `zapret2`, `v2rayN`, `v2rayTun`, `AmneziaWG`, `WireGuard`, `OpenVPN`, `NekoRay`, `Clash Verge`, `Hiddify`).
 
 ## Как это работает
 
