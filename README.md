@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/images/icons/voltra-logo.png" width="84" height="84" alt="Voltra logo" /></p>
 
-[RU Русский](docs/docs/README.md) • **EN English**
+**RU Русский** • [EN English](docs/EN/README.md)
 
 # Voltra
 
@@ -61,23 +61,23 @@ nvidia-smi), потолок ЦП (powercfg), и проверка внешних 
 
 ## Как это работает
 
-`Launch game or launcher -> Confirm live PID -> Apply session profile -> Auto-restore on exit`
+Запуск игры -> Проверка PID -> Профиль сессии -> Откат при выходе
 
-1. When launched from Home or through an external launcher, Voltra waits for the real game process (up to 300 seconds).
-2. When frame generation or attached mods are active, the native Windows timer resolution stays untouched.
-3. After the game closes, the power plan, timer resolution, and temporary files restore automatically.
+1. Ожидание живого процесса игры занимает до 300 секунд.
+2. При генерации кадров или модах сохраняется штатный таймер Windows.
+3. После закрытия игры питание, таймер и временные файлы откатываются сами.
 
 ## Трей и возможности
 
-- **Tray:** quick window restore, session state toggle, and clean exit with active session rollback.
-- **Games & Mods:** grouping into single-player, co-op, hybrid, and online anti-cheat titles; favorites, hidden list, alternate `.exe`, and per-session frame generation archives (`ModOverlay.lock` + `*.gb_bak`).
-- **System, Memory & Power:** Custom process mode, shader cache guard (4–30 GB), and full-screen power section notice with external utility and limit checks.
-- **FPS Logs:** reads existing logs from CapFrameX, PresentMon, MSI Afterburner / RTSS, and Fraps.
-- **Appearance & Updates:** 5 themes (75–100% opacity), RU | EN languages, and update checks via GitHub Releases.
+- **Трей:** возврат окна, статус сессии и выход с откатом.
+- **Игры и моды:** категории, избранное, скрытые, свой .exe и архивы на сессию (ModOverlay.lock + *.gb_bak).
+- **Система и питание:** пользовательские колонки, кэш шейдеров (4–30 ГБ) и проверка лимита ГП.
+- **Логи FPS:** чтение готовых замеров сторонних утилит.
+- **Оформление:** 5 тем (прозрачность 75–100%), RU / EN и проверка релизов.
 
 ## Документы и лицензия
 
-Distributed under **All Rights Reserved (Source-Available)** — source code in the Release branch is open for viewing and local builds.
+Модель **All Rights Reserved (Source-Available)** — исходники ветки Release открыты для просмотра и локальной сборки.
 
 - [Пользовательское соглашение](docs/TERMS.md)
 - [Отказ от ответственности](docs/DISCLAIMER.md)
